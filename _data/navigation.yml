@@ -9,11 +9,14 @@ main:
   - title: "Publications"
     url: "/#-publications"
 
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
+  - title: "Competitions"
+    url: "/#-competitions"
 
   - title: "Honors and Awards"
     url: "/#-honors-and-awards"
+
+  - title: "Invited Talks"
+    url: "/#-invited-talks"
 
   - title: "Academic Services"
     url: "/#-academic-services"

@@ -1,0 +1,40 @@
+{% assign publications = site.data.home_publications %}
+{% for group in publications.groups %}
+<section class="publication-group" aria-labelledby="{{ group.name | slugify }}">
+  <h2 id="{{ group.name | slugify }}" class="publication-group__heading">{{ group.name }}</h2>
+  {% for paper in group.papers %}
+  <article class="publication{% if paper.image %} publication--illustrated{% endif %}{% if group.compact %} publication--compact{% endif %}">
+    <h3 class="publication__title">{{ paper.title | escape }}</h3>
+    <div class="publication__details">
+      <p class="publication__authors">
+        {% for author in paper.authors -%}
+          {%- assign name = author | remove: '*' -%}
+          {%- assign profile = publications.author_links[name] -%}
+          {% if name == site.author.name %}<strong>{{ name }}</strong>{% elsif profile %}<a href="{{ profile | escape }}">{{ name }}</a>{% else %}{{ name }}{% endif %}{% if author contains '*' %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}
+        {%- endfor -%}
+        {% if group.compact %}. <em>{{ paper.venue | escape }}</em> <a href="{{ paper.links.Paper | escape }}" aria-label="Paper: {{ paper.title | escape }}">[Paper]</a>{% endif %}
+      </p>
+      {% unless group.compact %}
+      <p>{{ paper.venue | escape }}</p>
+      {% if paper.award %}
+      <p class="publication__award">{{ paper.award | escape }}</p>
+      {% endif %}
+      <p class="publication__links">
+        {% for link in paper.links %}
+        <a href="{{ link[1] | relative_url | escape }}" aria-label="{{ link[0] }} for {{ paper.title | escape }}">{{ link[0] }}</a>
+        {% endfor %}
+      </p>
+      <p>{{ paper.summary | escape }}</p>
+      {% endunless %}
+    </div>
+    {% if paper.image %}
+    <div class="publication__figure">
+      <img src="{{ paper.image | prepend: '/images/papers/' | relative_url }}" alt="{{ paper.alt | escape }}"
+           {% if paper.image_width and paper.image_height %}width="{{ paper.image_width }}" height="{{ paper.image_height }}"{% endif %} loading="lazy">
+      <span class="publication__badge">{{ paper.badge | escape }}</span>
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}

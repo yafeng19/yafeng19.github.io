@@ -1,0 +1,147 @@
+author_links:
+  Qianqian Xu: https://qianqianxu010.github.io/
+  Peisong Wen: https://scholar.google.com.hk/citations?user=Zk2XLWYAAAAJ&hl=zh-CN&oi=ao
+  Siran Dai: https://scholar.google.com.hk/citations?user=_6gw9FQAAAAJ&hl=zh-CN&oi=ao
+  Qingming Huang: https://people.ucas.ac.cn/~qmhuang
+  Xiaochun Cao: https://scst.sysu.edu.cn/teacher/CaoXiaochun
+  Zitai Wang: https://wang22ti.com/
+
+groups:
+  - name: Research Papers
+    papers:
+      - title: Variation-aware Temporal Correspondence for Self-Supervised Video Representation Learning
+        authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Qingming Huang*]
+        venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI, CCF-A), accepted in 2026.
+        badge: TPAMI 2026
+        image: tpami26.png
+        image_width: 6123
+        image_height: 2381
+        alt: VT-CoRe framework for patch registration, self-distillation, and temporal variation modeling
+        links:
+          Paper: https://arxiv.org/abs/2611.34220
+        summary: This paper proposes a self-supervised framework for temporal variation-aware video representation learning by modeling the evolution of corresponding representations across frames.
+
+      - title: "From Static to Dynamic: Exploring Self-supervised Image-to-Video Representation Transfer Learning"
+        authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Xilin Zhao, Qingming Huang*]
+        venue: Conference on Computer Vision and Pattern Recognition (CVPR, CCF-A), 2026.
+        badge: CVPR 2026
+        image: cvpr26a.png
+        image_width: 5442
+        image_height: 2211
+        alt: Co-Settle framework for image-to-video representation transfer
+        links:
+          Paper: https://arxiv.org/abs/2603.26597
+          Code: https://github.com/yafeng19/Co-Settle
+          Slides: https://github.com/yafeng19/Co-Settle
+          Project: https://github.com/yafeng19/Co-Settle
+        summary: This paper proposes a self-supervised image-to-video transfer learning method for effective trade-off between intra-video temporal consistency and inter-video semantic separability.
+
+      - title: "When the Future Becomes the Past: Taming Temporal Correspondence for Self-supervised Video Representation Learning"
+        authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Qingming Huang*]
+        venue: Conference on Computer Vision and Pattern Recognition (CVPR, CCF-A), 2025.
+        badge: CVPR 2025
+        image: cvpr25.png
+        image_width: 5039
+        image_height: 2047
+        alt: T-CORE framework for learning temporal correspondence in videos
+        links:
+          Paper: https://arxiv.org/abs/2503.15096
+          Code: https://github.com/yafeng19/T-CORE
+          Slides: https://github.com/yafeng19/T-CORE
+          Project: https://github.com/yafeng19/T-CORE
+        summary: This paper proposes a self-supervised framework for dense-level video representation learning with temporal correspondence.
+
+      - title: "Not All Pairs are Equal: Hierarchical Learning for Average-Precision-Oriented Video Retrieval"
+        authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Qingming Huang*]
+        venue: ACM International Conference on Multimedia (ACM MultiMedia, CCF-A), 2024.
+        award: Honourable Mention Award · Oral presentation (3.97%)
+        badge: ACMMM 2024 (Oral)
+        image: acmmm24.png
+        image_width: 6585
+        image_height: 3080
+        alt: Hierarchical average-precision optimization for video retrieval
+        links:
+          Paper: https://arxiv.org/abs/2407.15566
+          Code: https://github.com/yafeng19/HAP-VR
+          Slides: /resources/ACMMM2024_Oral.pdf
+          Project: https://github.com/yafeng19/HAP-VR
+        summary: This paper proposes a self-supervised video retrieval framework with hierarchical AP optimization from the view of aligning the training objective and the evaluation metric.
+
+      - title: "CODI: Improving Self-Supervised Vision Transformers with Cross Distillation"
+        authors: [Siran Dai, Qianqian Xu*, Peisong Wen, Yang Liu, Xiaochun Cao, Qingming Huang*]
+        venue: Annual Conference on Neural Information Processing Systems (NeurIPS, CCF-A), 2026.
+        badge: NeurIPS 2026
+        image: neurips26.png
+        image_width: 3486
+        image_height: 1103
+        alt: Cross distillation in self-supervised vision transformers
+        links:
+          Paper: https://arxiv.org/abs/2610.30639
+          Project: https://github.com/EldercatSAM/CODI
+        summary: This paper proposes cross distillation to transfer global class-token semantics into masked patch targets, improving both dense prediction and image classification in self-supervised Vision Transformers.
+
+      - title: Exploring Structural Degradation in Dense Representations for Self-supervised Learning
+        authors: [Siran Dai, Qianqian Xu*, Peisong Wen, Yang Liu, Qingming Huang*]
+        venue: Annual Conference on Neural Information Processing Systems (NeurIPS, CCF-A), 2025.
+        badge: NeurIPS 2025
+        image: neurips25.png
+        image_width: 1843
+        image_height: 913
+        alt: Structural degradation in dense visual representations
+        links:
+          Paper: https://arxiv.org/abs/2510.17299
+        summary: This paper provides an observation of dense degradation phenomenon in self-supervised learning and introduces a Dense representation Quality Estimator to mitigate dense degradation.
+
+      - title: Collaborative Salient Object Detection via Complex Background Semantic Modeling
+        authors: [Zitai Wang, Qianqian Xu*, Yuchen Cao, Yang Liu, Qingming Huang*]
+        venue: Chinese Journal of Computers (计算机学报, CCF-A), 2026.
+        badge: CJC 2026
+        image: cjc26.png
+        image_width: 3205
+        image_height: 1462
+        alt: Modeling complex backgrounds for co-salient object detection
+        links:
+          Paper: https://kns.cnki.net/kcms2/article/abstract?v=OGEEvuKkrhYso5Gd6juhmcmlnUp3D_muDen3-Jo4giItV_wJzCz_3k8WUqib_5DSppwCslKSMhQIINa445GY61nHGzHC7AjY8y-xztS7Gp2JwL74qLXTBr7upyUmpKzKSpz55lI55kydLNiG1HulgWkPk4EfqNv5VGW6v4ne041433d1b2-jTw==&uniplatform=NZKPT&language=CHS
+        summary: This paper introduces a co-salient object detection method that improves detection accuracy by explicitly addressing the semantic ambiguity and heterogeneity of background regions.
+
+      - title: "Safe Codebook: Token-Level Moderation for Safer Visual Autoregressive Generation"
+        authors: [Jiaxuan Zhang, Qianqian Xu*, Peisong Wen, Siran Dai, Yang Liu, Qingming Huang*]
+        venue: Conference on Computer Vision and Pattern Recognition (CVPR Findings, CCF-A), 2026.
+        badge: CVPR 2026
+        image: cvpr26b.png
+        image_width: 1527
+        image_height: 690
+        alt: Token-level moderation with Safe Codebook
+        links:
+          Paper: https://doi.org/10.1109/CVPRF71909.2026.00761
+        summary: This paper proposes a training-free controllable framework for Visual Autoregressive models to effectively suppress harmful content while maintaining high fidelity to the original image.
+
+  - name: Survey Papers
+    papers:
+      - title: "From Perception to Simulation: A Survey of Physics-Guided Video Representation Learning"
+        authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Qingming Huang*]
+        venue: Preprints.org
+        badge: Preprint 2026
+        image: survey2026.png
+        image_width: 7834
+        image_height: 3719
+        alt: Taxonomy of physics-guided video representation learning
+        links:
+          Paper: https://www.preprints.org/manuscript/202612.1242
+          Project: https://github.com/yafeng19/Awesome-PhysVideoRep
+        summary: This survey examines how physical priors guide video understanding, video generation, physical state estimation, and world models.
+
+  - name: Workshop Papers
+    compact: true
+    papers:
+      - title: Bootstrapping Physics-Grounded Video Generation through VLM-Guided Iterative Self-Refinement
+        authors: [Yang Liu, Xilin Zhao, Peisong Wen, Siran Dai, Qingming Huang]
+        venue: Perception Test Workshop, ICCV 2025.
+        links:
+          Paper: https://arxiv.org/abs/2511.20280
+
+      - title: Exploring Non-contrastive Self-supervised Representation Learning for Image-based Profiling
+        authors: [Siran Dai, Qianqian Xu, Peisong Wen, Yang Liu, Qingming Huang]
+        venue: Computer Vision for Drug Discovery Workshop, CVPR 2025.
+        links:
+          Paper: https://arxiv.org/abs/2506.14265v1

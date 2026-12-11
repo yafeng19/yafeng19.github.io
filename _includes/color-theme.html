@@ -1,0 +1,30 @@
+<script>
+  (function () {
+    var root = document.documentElement;
+    var preference = window.matchMedia('(prefers-color-scheme: dark)');
+    var storedTheme;
+
+    try {
+      storedTheme = localStorage.getItem('color-theme');
+    } catch (error) { /* Storage can be disabled. */ }
+
+    function applyTheme() {
+      var theme = storedTheme === 'light' || storedTheme === 'dark'
+        ? storedTheme : (preference.matches ? 'dark' : 'light');
+      root.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#171b22' : '#ffffff';
+    }
+
+    applyTheme();
+    preference.addEventListener('change', applyTheme);
+
+    document.addEventListener('click', function (event) {
+      if (!event.target.closest('.theme-toggle')) return;
+      storedTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      try {
+        localStorage.setItem('color-theme', storedTheme);
+      } catch (error) { /* Keep the choice for the current page. */ }
+    });
+  }());
+</script>

@@ -15,7 +15,7 @@ layout: compress
     {% include masthead.html %}
 
     <div id="main" role="main">
-      {% include sidebar.html %}
+      {% include sidebar.html show_visitors=true %}
     
       <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
         {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
@@ -29,16 +29,11 @@ layout: compress
 
     {% include scripts.html %}
 
-<!-- Footer -->
-<footer class="container">
-  <br><hr>
-  <!-- counts ip -->
-  <div class="row" style="text-align: center">
-    <a href="https://clustrmaps.com/site/1c6ri"  title="Visit tracker"><img src="//www.clustrmaps.com/map_v2.png?cl=080808&w=a&t=n&d=T68eITSAfc7Ka6LsOso8fAHcc6MPzWZKo5huCoQ19rk&co=ffffff&ct=808080"/></a>
-  </div>
-  <div class="row" style="text-align: center">
-    © 2024-2025 Yang Liu
-  </div>
-</footer>
+    <footer class="container">
+      <hr>
+      <div class="row" style="text-align: center">
+        © 2024–{{ site.time | date: "%Y" }} {{ site.author.name }}
+      </div>
+    </footer>
   </body>
 </html>

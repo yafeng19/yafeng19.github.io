@@ -1,0 +1,31 @@
+.visitor-map {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 1rem;
+  padding: 12px 10px 10px;
+  border: 1px solid #e7ecf0;
+  border-radius: 10px;
+  background-color: #f8fafb;
+
+  @media screen {
+    html[data-theme="dark"] & {
+      border-color: #323940;
+      background-color: #1d2126;
+    }
+  }
+
+  h3 { margin: 0; }
+  a { width: 9rem; max-width: 100%; }
+  img { display: block; height: auto; }
+
+  @include breakpoint($large) {
+    display: block;
+    width: 100%;
+    max-width: 15rem;
+
+    a { display: block; width: 100%; margin-top: 0.3rem; }
+  }
+}
