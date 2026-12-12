@@ -11,7 +11,7 @@ groups:
     papers:
       - title: Variation-aware Temporal Correspondence for Self-Supervised Video Representation Learning
         authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Qingming Huang*]
-        venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI, CCF-A), accepted in 2026.
+        venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (**TPAMI, CCF-A, IF=22.6**), accepted in 2026.
         badge: TPAMI 2026
         image: tpami26.png
         image_width: 6123
@@ -23,7 +23,7 @@ groups:
 
       - title: "From Static to Dynamic: Exploring Self-supervised Image-to-Video Representation Transfer Learning"
         authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Xilin Zhao, Qingming Huang*]
-        venue: Conference on Computer Vision and Pattern Recognition (CVPR, CCF-A), 2026.
+        venue: Conference on Computer Vision and Pattern Recognition (**CVPR, CCF-A**), 2026.
         badge: CVPR 2026
         image: cvpr26a.png
         image_width: 5442
@@ -38,7 +38,7 @@ groups:
 
       - title: "When the Future Becomes the Past: Taming Temporal Correspondence for Self-supervised Video Representation Learning"
         authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Qingming Huang*]
-        venue: Conference on Computer Vision and Pattern Recognition (CVPR, CCF-A), 2025.
+        venue: Conference on Computer Vision and Pattern Recognition (**CVPR, CCF-A**), 2025.
         badge: CVPR 2025
         image: cvpr25.png
         image_width: 5039
@@ -53,8 +53,9 @@ groups:
 
       - title: "Not All Pairs are Equal: Hierarchical Learning for Average-Precision-Oriented Video Retrieval"
         authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Qingming Huang*]
-        venue: ACM International Conference on Multimedia (ACM MultiMedia, CCF-A), 2024.
-        award: Honourable Mention Award · Oral presentation (3.97%)
+        venue: ACM International Conference on Multimedia (**ACM MultiMedia, CCF-A**), 2024.
+        award: Honourable Mention Award
+        presentation: Oral presentation (3.97%)
         badge: ACMMM 2024 (Oral)
         image: acmmm24.png
         image_width: 6585
@@ -69,7 +70,7 @@ groups:
 
       - title: "CODI: Improving Self-Supervised Vision Transformers with Cross Distillation"
         authors: [Siran Dai, Qianqian Xu*, Peisong Wen, Yang Liu, Xiaochun Cao, Qingming Huang*]
-        venue: Annual Conference on Neural Information Processing Systems (NeurIPS, CCF-A), 2026.
+        venue: Annual Conference on Neural Information Processing Systems (**NeurIPS, CCF-A**), 2026.
         badge: NeurIPS 2026
         image: neurips26.png
         image_width: 3486
@@ -82,7 +83,7 @@ groups:
 
       - title: Exploring Structural Degradation in Dense Representations for Self-supervised Learning
         authors: [Siran Dai, Qianqian Xu*, Peisong Wen, Yang Liu, Qingming Huang*]
-        venue: Annual Conference on Neural Information Processing Systems (NeurIPS, CCF-A), 2025.
+        venue: Annual Conference on Neural Information Processing Systems (**NeurIPS, CCF-A**), 2025.
         badge: NeurIPS 2025
         image: neurips25.png
         image_width: 1843
@@ -94,7 +95,7 @@ groups:
 
       - title: Collaborative Salient Object Detection via Complex Background Semantic Modeling
         authors: [Zitai Wang, Qianqian Xu*, Yuchen Cao, Yang Liu, Qingming Huang*]
-        venue: Chinese Journal of Computers (计算机学报, CCF-A), 2026.
+        venue: Chinese Journal of Computers (**计算机学报, CCF-A**), 2026.
         badge: CJC 2026
         image: cjc26.png
         image_width: 3205
@@ -106,7 +107,7 @@ groups:
 
       - title: "Safe Codebook: Token-Level Moderation for Safer Visual Autoregressive Generation"
         authors: [Jiaxuan Zhang, Qianqian Xu*, Peisong Wen, Siran Dai, Yang Liu, Qingming Huang*]
-        venue: Conference on Computer Vision and Pattern Recognition (CVPR Findings, CCF-A), 2026.
+        venue: Conference on Computer Vision and Pattern Recognition (**CVPR Findings, CCF-A**), 2026.
         badge: CVPR 2026
         image: cvpr26b.png
         image_width: 1527
@@ -131,9 +132,16 @@ groups:
           Project: https://github.com/yafeng19/Awesome-PhysVideoRep
         summary: This survey examines how physical priors guide video understanding, video generation, physical state estimation, and world models.
 
-  - name: Workshop Papers
+  - name: Workshop Papers & Technical Reports
+    id: workshop-papers
     compact: true
     papers:
+      - title: A Technical Report for CVPR 2026 Roboflow-20VL Few-Shot Object Detection Challenge
+        authors: [Chenhao Zhou, Qianqian Xu*, Minye Lei, Yihang Huang, Peisong Wen, Siran Dai, Yang Liu, Qingming Huang*]
+        venue: Technical report, 6th Workshop on Open World Vision, CVPR 2026.
+        links:
+          Paper: https://www.neeharperi.com/files/mr_ucas_techreport_cvprw26.pdf
+
       - title: Bootstrapping Physics-Grounded Video Generation through VLM-Guided Iterative Self-Refinement
         authors: [Yang Liu, Xilin Zhao, Peisong Wen, Siran Dai, Qingming Huang]
         venue: Perception Test Workshop, ICCV 2025.

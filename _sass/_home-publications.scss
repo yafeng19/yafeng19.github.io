@@ -40,9 +40,16 @@
   }
 }
 
+.publication__venue strong {
+  color: var(--venue-color);
+  font-weight: 700;
+}
+
 .publication__award {
   color: var(--award-color);
   font-weight: bold;
+
+  span { display: inline-block; }
 }
 
 .publication__details .publication__links,
@@ -66,6 +73,14 @@
       text-decoration: underline;
     }
   }
+}
+
+.page__content .competition-description {
+  margin-bottom: .4em;
+}
+
+.page__content .competition-links {
+  margin: 0 0 1.6em;
 }
 
 .publication--illustrated {

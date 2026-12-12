@@ -54,19 +54,21 @@ My research interests include world models, video representations learning, and 
 
 # 🏆 Competitions
 
-### Physics-IQ × Perception Test Challenge @ ICCV 2025, 3rd Place
+### Physics-IQ × Perception Test Challenge @ ICCV 2025, 3rd Place (Team MR-CAS)
 
-Team MR-CAS · **Yang Liu**, Xilin Zhao, Peisong Wen, Siran Dai, Qingming Huang<br>
+**Yang Liu**, Xilin Zhao, Peisong Wen, Siran Dai, Qingming Huang<br>
 We used feedback from a vision-language model to improve the physical consistency of generated videos.<br>
 **Our approach also drew interest from NVIDIA.**
+{: .competition-description}
 
 [Challenge](https://physics-iq.github.io/workshop/physics-iq-challenge.html) [Technical report](https://arxiv.org/abs/2511.20280) [Slides]({{ '/resources/ICCV_PhyIQ_talk.pdf' | relative_url }})
 {: .competition-links role="group" aria-label="Physics-IQ resources"}
 
-### AVA 3D Human Motion Generation Challenge @ CVPR 2025, 1st Place
+### AVA 3D Human Motion Generation Challenge @ CVPR 2025, 1st Place (Team MR-CAS)
 
-Team MR-CAS · **Yang Liu**, Qianqian Xu, Peisong Wen, Siran Dai, Qingming Huang<br>
+**Yang Liu**, Qianqian Xu, Peisong Wen, Siran Dai, Qingming Huang<br>
 We predicted the motion of blind and low-vision pedestrians from their past movements and a text description.
+{: .competition-description}
 
 [Challenge](https://accessibility-cv.github.io/#challenges) [Slides]({{ '/resources/CVPR2025_AVA_Talk.pdf' | relative_url }})
 {: .competition-links role="group" aria-label="AVA resources"}
@@ -75,16 +77,27 @@ We predicted the motion of blind and low-vision pedestrians from their past move
 
 Siran Dai, Qianqian Xu, Peisong Wen, **Yang Liu**, Qingming Huang<br>
 We trained SSLProfiler to recognize the effects of molecular perturbations across cell lines from microscopy images.
+{: .competition-description}
 
 [Challenge](https://cvdd-cvpr25.github.io/challenge.html) [Technical report](https://arxiv.org/abs/2506.14265v1)
 {: .competition-links role="group" aria-label="CVDD resources"}
 
+### Roboflow-20VL Few-Shot Object Detection Challenge @ CVPR 2026, In-Context Prompting Track, 2nd Place (Team MR UCAS)
+
+Chenhao Zhou, Qianqian Xu, Minye Lei, Yihang Huang, Peisong Wen, Siran Dai, **Yang Liu**, Qingming Huang<br>
+We used a few examples to tailor prompts to each domain, then asked a vision-language model to check the predicted object classes and bounding boxes.
+{: .competition-description}
+
+[Challenge](https://www.neeharperi.com/VPLOW26-Foundational-FSOD-Challenge#in-context-prompting-track-runner-up) [Technical report](https://www.neeharperi.com/files/mr_ucas_techreport_cvprw26.pdf) [Code](https://github.com/Chou2021/training-free-fsod)
+{: .competition-links role="group" aria-label="Roboflow-20VL resources"}
+
 # 🏅 Honors and Awards
 ### Research Awards
-- *2026.10*: **China Association for Science and Technology (CAST) Young Scientific and Technological Talent Development Program** (Doctoral Students) (中国科协青年科技人才培育工程-博士生专项), 2026.
-- *2026.10*: NeurIPS 2026 Top Reviewer. [\[Website\]](https://neurips.cc/Conferences/2026/ProgramCommittee).
-- *2025.10*: Outstanding report on 2025 China Journal of Image and Graphics Graduate Student Academic Salon. [\[Website\]](https://mp.weixin.qq.com/s/6-cKZ01YnX3ASSqN_8q2XQ)
-- *2024.12*: Excellent Poster on Young Scientists Conference of CSIG 2024. [\[Website\]](http://youth.csig.org.cn/CSIG2024/index.html#/announcement/2024-12-21-success).
+- *2026.10*: **China Association for Science and Technology (CAST) Young Scientific and Technological Talent Development Program** (Doctoral Students) (中国科协青年科技人才培育工程-博士生专项).
+- *2026.10*: NeurIPS 2026 Top Reviewer. (NeurIPS Top 审稿人) [\[Website\]](https://neurips.cc/Conferences/2026/ProgramCommittee).
+- *2025.11*: Outstanding Presentation Award at the University of Chinese Academy of Sciences 2025 Graduate Academic Forum. (中国科学院大学2025年研究生学术论坛优秀报告) [\[Website\]](https://cnic.cas.cn/yjsjy/pygl/202511/t20251119_8014065.html)
+- *2025.10*: Outstanding report on 2025 China Journal of Image and Graphics Graduate Student Academic Salon. (中国图象图形学报研究生学术沙龙杰出报告) [\[Website\]](https://mp.weixin.qq.com/s/6-cKZ01YnX3ASSqN_8q2XQ)
+- *2024.12*: Excellent Poster on Young Scientists Conference of CSIG 2024. (中国图像图形学会青科会优秀墙报) [\[Website\]](http://youth.csig.org.cn/CSIG2024/index.html#/announcement/2024-12-21-success).
 - *2024.10*: ACM MultiMedia 2024 Honourable Mention Award. (<font color='red'>ACM MultiMedia 2024 最佳论文荣誉提名奖</font>) [\[Website\]](https://2024.acmmm.org/awards).
 
 

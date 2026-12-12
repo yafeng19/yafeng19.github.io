@@ -1,7 +1,8 @@
 {% assign publications = site.data.home_publications %}
 {% for group in publications.groups %}
-<section class="publication-group" aria-labelledby="{{ group.name | slugify }}">
-  <h2 id="{{ group.name | slugify }}" class="publication-group__heading">{{ group.name }}</h2>
+{% assign group_id = group.id | default: group.name | slugify %}
+<section class="publication-group" aria-labelledby="{{ group_id }}">
+  <h2 id="{{ group_id }}" class="publication-group__heading">{{ group.name | escape }}</h2>
   {% for paper in group.papers %}
   <article class="publication{% if paper.image %} publication--illustrated{% endif %}{% if group.compact %} publication--compact{% endif %}">
     <h3 class="publication__title">{{ paper.title | escape }}</h3>
@@ -15,9 +16,11 @@
         {% if group.compact %}. <em>{{ paper.venue | escape }}</em> <a href="{{ paper.links.Paper | escape }}" aria-label="Paper: {{ paper.title | escape }}">[Paper]</a>{% endif %}
       </p>
       {% unless group.compact %}
-      <p>{{ paper.venue | escape }}</p>
-      {% if paper.award %}
-      <p class="publication__award">{{ paper.award | escape }}</p>
+      <div class="publication__venue">{{ paper.venue | escape | markdownify }}</div>
+      {% if paper.award or paper.presentation %}
+      <p class="publication__award">
+        {{ paper.award | escape }}{% if paper.award and paper.presentation %}, {% endif %}{% if paper.presentation %}<span>{{ paper.presentation | escape }}</span>{% endif %}
+      </p>
       {% endif %}
       <p class="publication__links">
         {% for link in paper.links %}
