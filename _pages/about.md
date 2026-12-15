@@ -58,7 +58,7 @@ My research interests include world models, video representations learning, and 
 
 **Yang Liu**, Xilin Zhao, Peisong Wen, Siran Dai, Qingming Huang<br>
 We used feedback from a vision-language model to improve the physical consistency of generated videos.<br>
-**Our approach also drew interest from NVIDIA.**
+**Our approach also drew interest from NVIDIA and Google DeepMind.**
 {: .competition-description}
 
 [Challenge](https://physics-iq.github.io/workshop/physics-iq-challenge.html) [Technical report](https://arxiv.org/abs/2511.20280) [Slides]({{ '/resources/ICCV_PhyIQ_talk.pdf' | relative_url }})

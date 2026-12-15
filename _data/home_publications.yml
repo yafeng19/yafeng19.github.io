@@ -138,7 +138,7 @@ groups:
     papers:
       - title: A Technical Report for CVPR 2026 Roboflow-20VL Few-Shot Object Detection Challenge
         authors: [Chenhao Zhou, Qianqian Xu*, Minye Lei, Yihang Huang, Peisong Wen, Siran Dai, Yang Liu, Qingming Huang*]
-        venue: Technical report, 6th Workshop on Open World Vision, CVPR 2026.
+        venue: 6th Workshop on Open World Vision, CVPR 2026.
         links:
           Paper: https://www.neeharperi.com/files/mr_ucas_techreport_cvprw26.pdf
 
