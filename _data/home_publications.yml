@@ -1,6 +1,7 @@
 author_links:
   Qianqian Xu: https://qianqianxu010.github.io/
   Peisong Wen: https://scholar.google.com.hk/citations?user=Zk2XLWYAAAAJ&hl=zh-CN&oi=ao
+  Boyu Han: https://boyuh.github.io/
   Siran Dai: https://scholar.google.com.hk/citations?user=_6gw9FQAAAAJ&hl=zh-CN&oi=ao
   Qingming Huang: https://people.ucas.ac.cn/~qmhuang
   Xiaochun Cao: https://scst.sysu.edu.cn/teacher/CaoXiaochun
@@ -11,7 +12,7 @@ groups:
     papers:
       - title: Variation-aware Temporal Correspondence for Self-Supervised Video Representation Learning
         authors: [Yang Liu, Qianqian Xu*, Peisong Wen, Siran Dai, Qingming Huang*]
-        venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (**TPAMI, CCF-A, IF=22.6**), accepted in 2026.
+        venue: IEEE Transactions on Pattern Analysis and Machine Intelligence (**TPAMI, CCF-A, IF=22.6**), 2026 (Accepted).
         badge: TPAMI 2026
         image: tpami26.png
         image_width: 6123
@@ -67,6 +68,31 @@ groups:
           Slides: /resources/ACMMM2024_Oral.pdf
           Project: https://github.com/yafeng19/HAP-VR
         summary: This paper proposes a self-supervised video retrieval framework with hierarchical AP optimization from the view of aligning the training objective and the evaluation metric.
+
+      - title: "Slot-JEPA: Object-Structured Prediction Interfaces for Latent World Models"
+        authors: [Peisong Wen, Qianqian Xu, Minye Lei, Siran Dai, Yang Liu, Qingming Huang]
+        venue: International Conference on Learning Representations (**ICLR, CCF-A**), 2027 (Accepted).
+        badge: ICLR 2027
+        image: iclr27a.png
+        image_width: 1488
+        image_height: 449
+        alt: Slot-JEPA slot decomposition and transition memory predictor
+        links:
+          Paper: https://openreview.net/forum?id=pP6eBCqjLf
+          Code: https://github.com/KID-7391/Slot-JEPA
+        summary: This paper proposes Slot-JEPA, which uses stable semantic slots and time-varying spatial masks for efficient transition retrieval and displacement-aware planning.
+
+      - title: "See More from Less: Sample-Efficient Generative Feedback for Fine-Grained Visual Understanding"
+        authors: [Jiaxuan Zhang, Qianqian Xu, Peisong Wen, Boyu Han, Siran Dai, Yang Liu, Qingming Huang]
+        venue: International Conference on Learning Representations (**ICLR, CCF-A**), 2027 (Accepted).
+        badge: ICLR 2027
+        image: iclr27b.png
+        image_width: 1802
+        image_height: 822
+        alt: SGF framework with a frozen VAR generator, margin regularization, and hierarchical boosting
+        links:
+          Paper: https://openreview.net/forum?id=ZMZN292Xwv
+        summary: This paper proposes Sample-efficient Generative Feedback (SGF), which combines margin regularization and hierarchical boosting to improve CLIP’s fine-grained visual understanding.
 
       - title: "CODI: Improving Self-Supervised Vision Transformers with Cross Distillation"
         authors: [Siran Dai, Qianqian Xu*, Peisong Wen, Yang Liu, Xiaochun Cao, Qingming Huang*]
@@ -137,7 +163,7 @@ groups:
     compact: true
     papers:
       - title: A Technical Report for CVPR 2026 Roboflow-20VL Few-Shot Object Detection Challenge
-        authors: [Chenhao Zhou, Qianqian Xu*, Minye Lei, Yihang Huang, Peisong Wen, Siran Dai, Yang Liu, Qingming Huang*]
+        authors: [Chenhao Zhou, Qianqian Xu, Minye Lei, Yihang Huang, Peisong Wen, Siran Dai, Yang Liu, Qingming Huang]
         venue: 6th Workshop on Open World Vision, CVPR 2026.
         links:
           Paper: https://www.neeharperi.com/files/mr_ucas_techreport_cvprw26.pdf

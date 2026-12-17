@@ -19,13 +19,13 @@ redirect_from:
 
 Hi! I'm Yang Liu, a PhD candidate in the School of Computer Science and Technology at the [University of Chinese Academy of Sciences](https://www.ucas.edu.cn/). I am advised by Prof. [Qingming Huang](https://qmhuang-ucas.github.io/) (IEEE Fellow) and Prof. [Qianqian Xu](https://qianqianxu010.github.io/) (Institute of Computing Technology, Chinese Academy of Sciences). I received my B.E. in Software Engineering from [Harbin Institute of Technology](https://www.hit.edu.cn/) in 2023.
 
-My research interests include world models, video representations learning, and self-supervised learning. I have authored or co-authored several papers in top-tier international journals and conferences, including TPAMI, NeurIPS, CVPR, and ACM Multimedia. If you are interested in my research, please email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
+My research interests include world models, video representations learning, and self-supervised learning. I have authored or co-authored 10 papers in top-tier international journals and conferences, including TPAMI, NeurIPS, ICLR, CVPR and ACM Multimedia. If you are interested in my research, please email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
 <div lang="zh-CN" markdown="1">
 
 柳洋（邮箱：[{{ site.author.email }}](mailto:{{ site.author.email }})），[中国科学院大学](https://www.ucas.edu.cn/)博士研究生（导师：[黄庆明教授](https://qmhuang-ucas.github.io/)），本科毕业于[哈尔滨工业大学](https://www.hit.edu.cn/)。研究方向为世界模型、视频表征学习和自监督学习。
 
-- 在 TPAMI、NeurIPS、CVPR、ACM Multimedia 等 CCF-A 类期刊和会议发表多篇论文，获 ACM Multimedia 2024 最佳论文荣誉提名奖、CVPR 国际竞赛冠军 2 项
+- 在 TPAMI、NeurIPS、ICLR、CVPR、ACM Multimedia 等 CCF-A 类期刊和会议发表10篇论文，获 ACM Multimedia 2024 最佳论文荣誉提名奖、CVPR 国际竞赛冠军 2 项
 - 入选中国科协青年科技人才培育工程博士生专项
 - 曾获得博士研究生国家奖学金、中国科学院院长优秀奖、北京市三好学生等荣誉奖项
 - 担任T-MM、ICML、NeurIPS、ICLR、CVPR等 CCF-A 类期刊/会议审稿人，被评为 NeurIPS Top 审稿人
@@ -36,6 +36,7 @@ My research interests include world models, video representations learning, and 
 
 <div class="news-scroll" role="region" aria-labelledby="-news" tabindex="0" markdown="1">
 
+- *2026.12*: Two papers have been accepted by **ICLR 2027**. 🎉🎉
 - *2026.12*: I released [Awesome-PhysVideoRep](https://github.com/yafeng19/Awesome-PhysVideoRep), a collection of papers and tools for our [survey on physics-guided video representation learning](https://www.preprints.org/manuscript/202612.1242). Follow and star ⭐ the repository. 🎉
 - *2026.11*: One paper has been accepted by **TPAMI**. 🎉🎉🎉
 - *2026.09*: One paper has been accepted by **NeurIPS 2026**. 🎉🎉
