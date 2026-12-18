@@ -133,7 +133,7 @@ groups:
 
       - title: "Safe Codebook: Token-Level Moderation for Safer Visual Autoregressive Generation"
         authors: [Jiaxuan Zhang, Qianqian Xu*, Peisong Wen, Siran Dai, Yang Liu, Qingming Huang*]
-        venue: Conference on Computer Vision and Pattern Recognition (**CVPR Findings, CCF-A**), 2026.
+        venue: Conference on Computer Vision and Pattern Recognition (**CVPR, CCF-A, Findings**), 2026.
         badge: CVPR 2026
         image: cvpr26b.png
         image_width: 1527
